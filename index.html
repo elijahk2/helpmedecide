@@ -1,26 +1,42 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
   <head>
     <script src="script.js" defer></script>
+    <meta charset="utf-8">
+    <meta name="description" content="Free online decision maker with several tools to make your choices easier, not harder."
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HelpMeDecide</title>
     <link rel="stylesheet" href="style.css">
     <link rel="icon" type="image/x-icon" href="/icon.ico">
   </head>
   <body>
-    <h1>HelpMeDecide</h1>
+    <div class="main-header">
+      <h1>HelpMeDecide</h1>
+      <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About &amp; Contact</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </nav>
+    </div>
+    <p>Do you struggle to make decisions? Look no further than this website! It contains several tools to help out and make your work easier!</p>
+    <p>The Coin Flipper: An all time great. Why not hand the choice over to the random forces of nature to choose for you.</p>
     <div class="box-container">
       <div class="box">
         <button id="flip-button">Coin Flip</button>
         <p id="flip-result">Click the button to start</p>
       </div>
+      <p>Nearly as classic as the Coin Flipper, this allows for more than a binary choice. 6 options? Don't worry.</p>
       <div class="box">
         <button id="dice-button">Die Roll</button>
         <p id="dice-result">Roll the die</p>
       </div>
+      <p>Ignore the history that an 8 ball carries, you aren't talking to demons. Just...generating a random answer from a list of possible options! Totally not occult. Right?</p>
       <div class="box">
         <h2>The 8-Ball</h2>
         <button id="8-ball-button">Ask me anything!</button>
         <p id="8-ball-result">I think...</p>
       </div>
+      <p>Now this - this is the perfect tool. You can tell it exactly what and how many tasks, activities, or occupations you have to choose from, and it will pick one to occupy your afternoon with!</p>
       <div class="box">
         <form id="item-form">
           <input id="item-input" type="text" placeholder="e.g. Go for a walk">
@@ -31,5 +47,13 @@
         <p id="activity-result" aria-live="polite">Add activities, then pick one.</p>
       </div>
     </div>
+  <div id="how-to">
+    <h2>How to use HelpMeDecide:</h2>
+    <ol>
+      <li>Review your options.</li>
+      <li>Choose a tool. If you need a choice between two things, use the Coin Flipper. If you have up to 6, use the Dice Roller. Or, use the 8-Ball and custom list tools to customize your experience even more.</li>
+      <li>Click the button, and proceed through your day doing the task the website picked for you! Thanks for using HelpMeDecide, and I hope you will come back to ruin your agency even more!</li>
+    </ol>
+  </div>
   </body>
 </html>
