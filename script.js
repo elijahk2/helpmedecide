@@ -62,8 +62,8 @@ const eightBallResponses = [
   "Heck no."
 ];
 
-const eightBallButton = document.getElementById("8-ball-button");
-const eightBallResult = document.getElementById("8-ball-result");
+const eightBallButton = document.getElementById("eight-ball-button");
+const eightBallResult = document.getElementById("eight-ball-result");
 
 eightBallButton.addEventListener("click", function () {
   if (eightBallResponses.length === 0) {

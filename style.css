@@ -29,6 +29,7 @@ h1 {
 
 #flip-button {
     width: 180px;
+    height: 44px;
     font-size: 18px;
     box-sizing: border-box;
     text-align: center;
@@ -36,9 +37,19 @@ h1 {
 
 #dice-button {
     width: 180px;
+    height: 44px;
     font-size: 18px;
     box-sizing: border-box;
     text-align: center;
+}
+
+#eight-ball-button {
+  height: 44px;
+}
+
+#pick-activity-button {
+  height: 44px;
+  margin-top: 15px;
 }
 
 body {
@@ -64,7 +75,7 @@ body {
   display: flex;
   flex-wrap: wrap;
   gap: 16px;
-  bottom: 10px;
+  margin-bottom: 21px;
 }
 
 .site-nav a:hover {
