@@ -8,8 +8,24 @@ h1 {
 
 .box-container {
   display: flex;
-  flex-direction: column;
-  gap: 12px;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.tool {
+  flex: 0 0 100%;
+  margin: 0 auto;
+}
+
+.tool p {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+@media (min-width: 750px) {
+  .tool {
+    flex: 0 0 calc(50% - 8px);
+  }
 }
 
 .box {
@@ -25,6 +41,8 @@ h1 {
   flex-direction: column;
   justify-content: center;
   align-items: center;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 #flip-button {
@@ -54,6 +72,9 @@ h1 {
 
 body {
     background-color: #ff9595;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 16px;
 }
 
 #item-list:empty {
@@ -61,14 +82,23 @@ body {
 }
 
 .main-header {
-  position: sticky;
   top: 0;
+  position: sticky;
   display: flex;
   flex-direction: column;
   align-items: center;
   background-color: #e0e0e0;
   border-radius: 12px;
   border: 1px solid black;
+}
+
+.main-header h1 {
+  font-size: 40px;
+  margin: 12px 0 8px;
+}
+
+.site-nav {
+  margin-bottom: 12px;
 }
 
 .site-nav {
@@ -80,4 +110,24 @@ body {
 
 .site-nav a:hover {
   text-decoration: underline;
+}
+
+p {
+  max-width: 40ch;
+}
+
+.wide {
+  max-width: 65ch;
+}
+
+.intro {
+  font-size: 25px;
+  max-width: 65ch;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+li {
+  max-width: 65ch;
 }

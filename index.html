@@ -20,33 +20,44 @@
         <a href="privacy.html">Privacy Policy</a>
       </nav>
     </div>
-    <p>Do you struggle to make decisions? Look no further than this website! It contains several tools to help out and make your work easier!</p>
-    <p>The Coin Flipper: An all time great. Why not hand the choice over to the random forces of nature to choose for you.</p>
+    <p class="wide intro">You found it. The place you can retreat to when the world forces you to choose between eating at a restaurant or cooking something for yourself. To go to a movie or go on a walk. To hang out with friends or hide away in your room. Here, those choices are made easy.</p>
     <div class="box-container">
-      <div class="box">
-        <button id="flip-button">Coin Flip</button>
-        <p id="flip-result">Click the button to start</p>
+      <div class="tool">
+        <p><strong>The Coin Flipper:</strong> An all time great. Why not hand the choice over to the random forces of nature to choose for you.</p>
+        <div class="box">
+          <h2>Coin Flipper</h2>
+          <button id="flip-button">Flip</button>
+          <p id="flip-result">Click the button to start</p>
+        </div>
       </div>
-      <p>Nearly as classic as the Coin Flipper, this allows for more than a binary choice. 6 options? Don't worry.</p>
-      <div class="box">
-        <button id="dice-button">Die Roll</button>
-        <p id="dice-result">Roll the die</p>
+      <div class="tool">
+        <p><strong>The Dice Roller:</strong> Nearly as classic as the Coin Flipper, this allows for more than a binary choice. 6 options? Don't worry.</p>
+        <div class="box">
+          <h2>Dice Roller</h2>
+          <button id="dice-button">Roll</button>
+          <p id="dice-result">Roll the die</p>
+        </div>
       </div>
-      <p>Ignore the history that an 8 ball carries, you aren't talking to demons. Just...generating a random answer from a list of possible options! Totally not occult. Right?</p>
-      <div class="box">
-        <h2>The 8-Ball</h2>
-        <button id="eight-ball-button">Ask me anything!</button>
-        <p id="eight-ball-result">I think...</p>
+      <div class="tool">
+        <p><strong>The 8-Ball:</strong> Ignore the history that an 8 ball carries, you aren't talking to demons. Just...generating a random answer from a list of possible options! Totally not occult. Right?</p>
+        <div class="box">
+          <h2>The 8-Ball</h2>
+          <button id="eight-ball-button">Ask me anything!</button>
+          <p id="eight-ball-result">I think...</p>
+        </div>
       </div>
-      <p>Now this - this is the perfect tool. You can tell it exactly what and how many tasks, activities, or occupations you have to choose from, and it will pick one to occupy your afternoon with!</p>
-      <div class="box">
-        <form id="item-form">
-          <input id="item-input" type="text" placeholder="e.g. Go for a walk">
-          <button type="submit">Add</button>
-        </form>
-        <ul id="item-list"></ul>
-        <button id="pick-activity-button" type="button">Pick an Activity</button>
-        <p id="activity-result" aria-live="polite">Add activities, then pick one.</p>
+      <div class="tool">
+        <p><strong>Custom List:</strong> Now this - this is the perfect tool. You can tell it exactly what and how many tasks, activities, or occupations you have to choose from, and it will pick one to occupy your afternoon with!</p>
+        <div class="box">
+          <h2>Custom List</h2>
+          <form id="item-form">
+            <input id="item-input" type="text" placeholder="e.g. Go for a walk">
+            <button type="submit">Add</button>
+          </form>
+          <ul id="item-list"></ul>
+          <button id="pick-activity-button" type="button">Pick an Activity</button>
+          <p id="activity-result" aria-live="polite">Add activities, then pick one.</p>
+        </div>
       </div>
     </div>
     <div id="how-to">

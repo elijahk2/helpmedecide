@@ -1,19 +1,31 @@
+function showDelayedResult(button, output, pendingMessage, getResult) {
+  button.disabled = true;
+  output.textContent = pendingMessage;
+
+  setTimeout(() => {
+    output.textContent = getResult();
+    button.disabled = false;
+  }, 2000);
+}
+
 // Coin flip button code
 const flip_button = document.getElementById("flip-button");
 const flip_result = document.getElementById("flip-result");
 
 flip_button.addEventListener("click", () => {
-const coin = Math.random() < 0.5 ? "Heads" : "Tails";
-flip_result.textContent = coin;
+  showDelayedResult(flip_button, flip_result, "Flipping...", () =>
+    Math.random() < 0.5 ? "Heads" : "Tails"
+  );
 });
 
-// Coin flip button code
+// Dice roll button code
 const dice_button = document.getElementById("dice-button");
 const dice_result = document.getElementById("dice-result");
 
 dice_button.addEventListener("click", () => {
-const roll = Math.floor(Math.random() * 6) + 1;
-dice_result.textContent = roll;
+  showDelayedResult(dice_button, dice_result, "Rolling...", () =>
+    String(Math.floor(Math.random() * 6) + 1)
+  );
 });
 
 // List input code
@@ -39,13 +51,14 @@ form.addEventListener("submit", function (event) {
 pickActivityButton.addEventListener("click", function () {
   const activities = Array.from(list.children).map((activity) => activity.textContent || "");
 
-  if (activities.length === 0) {
-    activityResult.textContent = "Add an activity first.";
-    return;
-  }
+  showDelayedResult(pickActivityButton, activityResult, "Picking...", () => {
+    if (activities.length === 0) {
+      return "Add an activity first.";
+    }
 
-  const randomIndex = Math.floor(Math.random() * activities.length);
-  activityResult.textContent = `Result: ${activities[randomIndex]}`;
+    const randomIndex = Math.floor(Math.random() * activities.length);
+    return `Result: ${activities[randomIndex]}`;
+  });
 });
 
 // 8 Ball Response Code
@@ -66,11 +79,12 @@ const eightBallButton = document.getElementById("eight-ball-button");
 const eightBallResult = document.getElementById("eight-ball-result");
 
 eightBallButton.addEventListener("click", function () {
-  if (eightBallResponses.length === 0) {
-    eightBallResult.textContent = "Add some responses in the script first.";
-    return;
-  }
+  showDelayedResult(eightBallButton, eightBallResult, "Thinking...", () => {
+    if (eightBallResponses.length === 0) {
+      return "Add some responses in the script first.";
+    }
 
-  const randomIndex = Math.floor(Math.random() * eightBallResponses.length);
-  eightBallResult.textContent = eightBallResponses[randomIndex];
+    const randomIndex = Math.floor(Math.random() * eightBallResponses.length);
+    return eightBallResponses[randomIndex];
+  });
 });
