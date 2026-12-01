@@ -116,7 +116,7 @@ p {
   max-width: 40ch;
 }
 
-.wide {
+.wide p {
   max-width: 65ch;
 }
 
